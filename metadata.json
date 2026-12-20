@@ -1,0 +1,6 @@
+{
+  "name": "Metropolis Pristine — Resident Community Portal",
+  "description": "Official resident community portal for Metropolis Pristine (Society Ward Number 6) with apartment information, association directory, amenities booking, service providers, rules, documents, notices, and emergency contacts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

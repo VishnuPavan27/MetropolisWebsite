@@ -1,0 +1,759 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Metropolis Pristine — Resident Community Portal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2ea0d57a1b49fe98===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C89D3C',
+        'success': '#146C2E',
+        'on-success': '#FFFFFF',
+        'success-container': '#D3F4D9',
+        'on-success-container': '#0B461C',
+        'warning': '#8C5000',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFDFB8',
+        'on-warning-container': '#4D2A00',
+        'light-primary': '#0F294A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3D66',
+        'light-on-primary-container': '#EBF1FF',
+        'light-secondary': '#795900',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEFD5',
+        'light-on-secondary-container': '#402D00',
+        'light-tertiary': '#30476A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D5E3FF',
+        'light-on-tertiary-container': '#001B3B',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FC',
+        'light-on-background': '#191C1E',
+        'light-surface': '#F7F9FC',
+        'light-surface-dim': '#D8DADD',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4F7',
+        'light-surface-container': '#ECEEF1',
+        'light-surface-container-high': '#E6E8EB',
+        'light-surface-container-highest': '#E0E3E6',
+        'light-on-surface': '#191C1E',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#44474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#183152',
+        'light-inverse-on-surface': '#EFF1F4',
+        'light-inverse-primary': '#B0C8F1',
+        'dark-primary': '#B0C8F1',
+        'dark-on-primary': '#183152',
+        'dark-primary-container': '#0F294A',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#EEC05B',
+        'dark-on-secondary': '#402D00',
+        'dark-secondary-container': '#5C4300',
+        'dark-on-secondary-container': '#FFEFD5',
+        'dark-tertiary': '#95ACD4',
+        'dark-on-tertiary': '#001B3B',
+        'dark-tertiary-container': '#30476A',
+        'dark-on-tertiary-container': '#D5E3FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101416',
+        'dark-on-background': '#E0E3E6',
+        'dark-surface': '#101416',
+        'dark-surface-dim': '#101416',
+        'dark-surface-bright': '#363A3C',
+        'dark-surface-container-lowest': '#0B0F11',
+        'dark-surface-container-low': '#191C1E',
+        'dark-surface-container': '#1D2022',
+        'dark-surface-container-high': '#272A2D',
+        'dark-surface-container-highest': '#323538',
+        'dark-on-surface': '#E0E3E6',
+        'dark-surface-variant': '#44474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#44474E',
+        'dark-inverse-surface': '#E0E3E6',
+        'dark-inverse-on-surface': '#2D3133',
+        'dark-inverse-primary': '#0F294A',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-light-primary text-light-on-primary border-b border-accent/40">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xs flex flex-wrap items-center justify-between gap-gutter-sm">
+        <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">
+          Welcome to Metropolis Pristine – Your Community, Your Home.
+        </p>
+        <div class="flex items-center gap-gutter-md">
+          <span class="inline-flex items-center gap-gutter-xs font-mono text-mono-md text-light-on-primary" data-design-text-token="mono-md">
+            <span class="material-symbols-outlined text-[16px] text-accent" aria-hidden="true">verified_user</span>
+            Society Ward No. 6
+          </span>
+          <a href="tel:+910000000000" class="inline-flex items-center gap-gutter-xs font-label text-label-sm text-light-on-primary hover:text-accent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">emergency</span>
+            <span data-design-text-token="label-sm">Security Desk: +91 00000 00000</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm lg:gap-gutter-md">
+        <!-- Brand Logo -->
+        <a href="#top" class="flex items-center gap-gutter-sm min-w-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded">
+          <div class="w-9 h-9 sm:w-10 sm:h-10 shrink-0 rounded bg-light-primary text-light-on-primary flex items-center justify-center border border-accent">
+            <span class="font-display text-title-md text-accent" data-design-text-token="title-md">MP</span>
+          </div>
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-light-primary tracking-wide leading-tight whitespace-nowrap" data-design-text-token="title-md">METROPOLIS PRISTINE</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant whitespace-nowrap" data-design-text-token="label-sm">Resident Community Portal</span>
+          </div>
+        </a>
+
+        <!-- Primary Navigation (Desktop) -->
+        <nav aria-label="Primary navigation" class="hidden xl:flex items-center gap-gutter-lg shrink-0">
+          <a href="#top" class="whitespace-nowrap font-label text-label-lg text-light-primary border-b-2 border-accent pb-gutter-xs" data-design-text-token="label-lg">Home</a>
+          <a href="#quick-access" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs" data-design-text-token="label-lg">Apartment Info</a>
+          <a href="#quick-access" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs" data-design-text-token="label-lg">Association</a>
+          <a href="#quick-access" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs" data-design-text-token="label-lg">Amenities</a>
+          <a href="#quick-access" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs" data-design-text-token="label-lg">Services</a>
+          <a href="#announcements" class="whitespace-nowrap font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change pb-gutter-xs" data-design-text-token="label-lg">Notices</a>
+        </nav>
+
+        <!-- Search & Auth Actions -->
+        <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm shrink-0">
+          <!-- COMPONENT: searchbar-standard -->
+          <div class="relative hidden md:block">
+            <form id="global-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="relative flex items-center w-64 bg-light-surface-container-low border border-light-outline-variant rounded px-gutter-md py-gutter-xs focus-within:border-light-primary focus-within:bg-light-surface-container-lowest focus-within:ring-1 focus-within:ring-light-primary">
+              <input id="global-search-input" type="search" aria-label="Search Metropolis Pristine portal" placeholder="Search electrician, rules, pool..." autocomplete="off" class="w-full bg-transparent border-0 p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+              <button type="submit" aria-label="Submit search" class="ml-gutter-sm inline-flex items-center justify-center text-light-on-surface-variant hover:text-light-primary">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+              </button>
+            </form>
+            <div id="search-results-dropdown" hidden class="absolute right-0 mt-gutter-xs w-80 bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg py-gutter-xs z-40" role="region" aria-label="Search results"></div>
+          </div>
+
+          <!-- COMPONENT: button-primary -->
+          <button id="open-login-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" aria-label="Resident Sign In" class="inline-flex items-center justify-center gap-gutter-xs sm:gap-gutter-sm px-gutter-sm sm:px-gutter-md lg:px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">login</span>
+            <span class="hidden sm:inline font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Resident Sign In</span>
+          </button>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="xl:hidden inline-flex items-center justify-center w-10 h-10 rounded text-light-on-surface hover:bg-light-surface-container shrink-0">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav" hidden class="xl:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-md">
+        <nav aria-label="Mobile navigation" class="grid grid-cols-2 gap-gutter-sm">
+          <a href="#top" class="font-label text-label-lg text-light-primary px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low">Home</a>
+          <a href="#quick-access" class="font-label text-label-lg text-light-on-surface-variant px-gutter-sm py-gutter-xs rounded hover:bg-light-surface-container-low">Apartment Info</a>
+          <a href="#quick-access" class="font-label text-label-lg text-light-on-surface-variant px-gutter-sm py-gutter-xs rounded hover:bg-light-surface-container-low">Association</a>
+          <a href="#quick-access" class="font-label text-label-lg text-light-on-surface-variant px-gutter-sm py-gutter-xs rounded hover:bg-light-surface-container-low">Amenities</a>
+          <a href="#quick-access" class="font-label text-label-lg text-light-on-surface-variant px-gutter-sm py-gutter-xs rounded hover:bg-light-surface-container-low">Services</a>
+          <a href="#announcements" class="font-label text-label-lg text-light-on-surface-variant px-gutter-sm py-gutter-xs rounded hover:bg-light-surface-container-low">Notices</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="top" class="flex-1">
+
+      <!-- Welcome Banner -->
+      <section class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xl lg:py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-accent/40">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">apartment</span>
+              <span class="font-label text-label-sm uppercase tracking-wider" data-design-text-token="label-sm">Society Ward Number: 6 · Official Portal</span>
+            </div>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-primary text-balance">Welcome to Metropolis Pristine</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Your one-stop destination for apartment information, community services, important contacts, and resident updates.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="#quick-access" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">grid_view</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Explore Community Hub</span>
+              </a>
+              <a href="#important-info" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px] text-light-error" aria-hidden="true">emergency</span>
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Emergency Contacts</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="relative rounded-lg overflow-hidden border border-light-outline-variant shadow-sm bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLXh9sH8UvsIy3xb_MaQrrKZ7ui3R58mHnE1LmBPTsUt0b0bfdkUgip1Samass7Xw8wYUBOWmAFgyKO7jNkNg6uEg7F94A4bPWWkLCN602e3cOMbL-mHaPhyK-J06lGGEuwgOKkpVtsDfJsNBFITIy7T2PmJ25QwPgQfADwpFIMn5guzdmW3iK4mT0Ki1h67vhipu_vSaD4do1Ixttzxvuejl3NMtJTb4uueCpo4fMr-iJEXGTY7UUqwdfa3kx42T-_3c" alt="Metropolis Pristine residential apartment complex and landscaped gardens" class="w-full h-64 lg:h-80 object-cover" data-stitch-original-src="694d3d59d72155cc===../../images/hero_metropolis_pristine.jpg">
+              <div class="px-gutter-md py-gutter-sm bg-light-surface-container-lowest border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Metropolis Pristine Residential Complex</span>
+                <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">Ward 06</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Important Information Widgets -->
+      <section id="important-info" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xl">
+        <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm mb-gutter-lg">
+          <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">At a Glance</h2>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Key community details &amp; verified contacts</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Widget 1: Society Ward & Address -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Ward &amp; Address</h3>
+              <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">location_city</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">Society Ward Number: 6</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                [Apartment Street Address, City, PIN Code — Configurable by Admin]
+              </p>
+            </div>
+          </article>
+
+          <!-- Widget 2: Towers & Units -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Blocks &amp; Residences</h3>
+              <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">domain</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">Configurable</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Total Blocks / Towers, Floors &amp; Residential Units managed in Admin.
+              </p>
+            </div>
+          </article>
+
+          <!-- Widget 3: Association Contact -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Association Office</h3>
+              <span class="material-symbols-outlined text-light-secondary" aria-hidden="true">support_agent</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Secretary &amp; Management Desk</p>
+              <p class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">+91 00000 00000</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant">
+              <a href="tel:+910000000000" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+                <span data-design-text-token="label-lg">Call Association</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Widget 4: Emergency Contact -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-light-surface-container-lowest border border-light-error/40 rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-title text-title-md text-light-error" data-design-text-token="title-md">Emergency Desk</h3>
+              <span class="material-symbols-outlined text-light-error" aria-hidden="true">emergency</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">24/7 Security Gate &amp; Lift Rescue</p>
+              <p class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">[Verify in Admin]</p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant">
+              <a href="tel:+910000000000" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded bg-light-error text-light-on-error font-label text-label-lg">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">call</span>
+                <span data-design-text-token="label-lg">Call Security</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Quick Access Cards (All 10 Portal Sections) -->
+      <section id="quick-access" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-lg">
+        <div class="flex flex-wrap items-baseline justify-between gap-gutter-sm mb-gutter-lg">
+          <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Community Directory &amp; Services</h2>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Select a section to view details</span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-md items-stretch">
+          <!-- 1. Apartment Information -->
+          <a href="#apartment-information" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group bg-light-surface-container-lowest border border-light-outline-variant hover:border-accent rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-primary-container/10 text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">apartment</span>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Apartment Information</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Ward 6 profile, towers, floors &amp; unit overview.</p>
+            </div>
+          </a>
+
+          <!-- 2. Association Members -->
+          <a href="#association-members" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group bg-light-surface-container-lowest border border-light-outline-variant hover:border-accent rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-primary-container/10 text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">groups</span>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Association Members</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Committee directory with call &amp; email shortcuts.</p>
+            </div>
+          </a>
+
+          <!-- 3. Amenities -->
+          <a href="#amenities" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group bg-light-surface-container-lowest border border-light-outline-variant hover:border-accent rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-primary-container/10 text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">pool</span>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Amenities</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Clubhouse, pool, gym, timings &amp; booking rules.</p>
+            </div>
+          </a>
+
+          <!-- 4. Apartment Rules & Regulations -->
+          <a href="#rules-regulations" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group bg-light-surface-container-lowest border border-light-outline-variant hover:border-accent rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-primary-container/10 text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">gavel</span>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Rules &amp; Regulations</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Society bylaws, parking, pets &amp; PDF download.</p>
+            </div>
+          </a>
+
+          <!-- 5. Service Providers -->
+          <a href="#service-providers" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group bg-light-surface-container-lowest border border-light-outline-variant hover:border-accent rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-primary-container/10 text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">handyman</span>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Service Providers</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Electricians, plumbers, housekeeping &amp; local help.</p>
+            </div>
+          </a>
+
+          <!-- 6. Emergency Contacts -->
+          <a href="#emergency-contacts" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group bg-light-surface-container-lowest border border-light-outline-variant hover:border-accent rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-error-container text-light-on-error-container flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">emergency</span>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Emergency Contacts</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Police, fire, hospital, security &amp; lift rescue.</p>
+            </div>
+          </a>
+
+          <!-- 7. Important Documents -->
+          <a href="#important-documents" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group bg-light-surface-container-lowest border border-light-outline-variant hover:border-accent rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-primary-container/10 text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">folder_open</span>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Important Documents</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Meeting minutes, forms &amp; association PDFs.</p>
+            </div>
+          </a>
+
+          <!-- 8. Announcements & Notices -->
+          <a href="#announcements" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group bg-light-surface-container-lowest border border-light-outline-variant hover:border-accent rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">campaign</span>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Announcements</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Water, power, lift notices &amp; festival updates.</p>
+            </div>
+          </a>
+
+          <!-- 9. Contact Association -->
+          <a href="#contact-association" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group bg-light-surface-container-lowest border border-light-outline-variant hover:border-accent rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-primary-container/10 text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">mail</span>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Contact Association</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Submit resident inquiries &amp; office requests.</p>
+            </div>
+          </a>
+
+          <!-- 10. Location & Directions -->
+          <a href="#location-directions" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full group bg-light-surface-container-lowest border border-light-outline-variant hover:border-accent rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md transition-colors duration-state-change ease-state-change">
+            <header class="flex items-start justify-between gap-gutter-sm">
+              <div class="w-10 h-10 rounded bg-light-primary-container/10 text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+              </div>
+              <span class="material-symbols-outlined text-light-on-surface-variant group-hover:text-light-primary" aria-hidden="true">arrow_forward</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Location &amp; Map</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Google Maps directions &amp; nearby landmarks.</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Latest Announcements & Notices -->
+      <section id="announcements" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xl">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm mb-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <h2 class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Latest Announcements &amp; Notices</h2>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[24px] h-[24px] px-gutter-xs rounded-full bg-light-primary/10 text-light-primary">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">3</span>
+            </span>
+          </div>
+          <a href="#announcements" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline">
+            <span data-design-text-token="label-lg">View All Notices</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Notice 1: Urgent -->
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Urgent</span>
+                </span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">20 Dec 2026</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Scheduled Overhead Tank Cleaning</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Sample placeholder notice: Water supply maintenance schedule will be published here by the Association prior to tank cleaning.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Water Supply Updates</span>
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">water_drop</span>
+            </footer>
+          </article>
+
+          <!-- Notice 2: Important -->
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Important</span>
+                </span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">18 Dec 2026</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Annual General Body Meeting</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Sample placeholder notice: Agenda, date, and venue details for the upcoming residents&#39; association meeting will be posted here.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Important Meetings</span>
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">event</span>
+            </footer>
+          </article>
+
+          <!-- Notice 3: Normal -->
+          <article class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Normal</span>
+                </span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">15 Dec 2026</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-primary" data-design-text-token="title-md">Passenger Lift Inspection</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Sample placeholder notice: Routine elevator servicing timings by tower will be updated by the maintenance team.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Lift Maintenance Notices</span>
+              <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">elevator</span>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-primary text-light-on-primary border-t-2 border-accent mt-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded bg-light-primary text-accent flex items-center justify-center border border-accent">
+              <span class="font-display text-title-md" data-design-text-token="title-md">MP</span>
+            </div>
+            <div>
+              <p class="font-headline text-title-md text-light-on-primary" data-design-text-token="title-md">METROPOLIS PRISTINE</p>
+              <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">Resident Community Portal</p>
+            </div>
+          </div>
+          <p class="font-body text-body-md text-light-on-primary-container max-w-prose" data-design-text-token="body-md">
+            Designed to keep our community connected and informed.
+          </p>
+        </div>
+
+        <div class="md:col-span-7">
+          <h3 class="font-label text-label-lg text-accent mb-gutter-md" data-design-text-token="label-lg">Quick Links</h3>
+          <ul class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm font-body text-body-md text-light-on-primary-container">
+            <li><a href="#apartment-information" class="hover:text-light-on-primary hover:underline">Apartment Information</a></li>
+            <li><a href="#association-members" class="hover:text-light-on-primary hover:underline">Association Contacts</a></li>
+            <li><a href="#service-providers" class="hover:text-light-on-primary hover:underline">Service Providers</a></li>
+            <li><a href="#amenities" class="hover:text-light-on-primary hover:underline">Amenities</a></li>
+            <li><a href="#rules-regulations" class="hover:text-light-on-primary hover:underline">Rules and Regulations</a></li>
+            <li><a href="#emergency-contacts" class="hover:text-light-on-primary hover:underline">Emergency Contacts</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-light-primary-container py-gutter-md px-gutter-md lg:px-page-margin text-center">
+        <p class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">
+          Metropolis Pristine · Society Ward Number 6 · Resident Community Portal
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Resident / Admin Sign-In Modal -->
+  <div id="login-modal" hidden class="fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="login-modal-title">
+    <div class="w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-xl p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <h2 id="login-modal-title" class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Portal Sign In</h2>
+        <button id="close-login-btn" type="button" aria-label="Close sign in modal" class="w-9 h-9 rounded-full inline-flex items-center justify-center text-light-on-surface-variant hover:bg-light-surface-container">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <form id="login-form" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="login-email" class="font-label text-label-lg text-light-on-surface">Resident or Admin Email</label>
+          <input id="login-email" type="email" required placeholder="resident@metropolispristine.example" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <label for="login-password" class="font-label text-label-lg text-light-on-surface">Password</label>
+          <input id="login-password" type="password" required placeholder="Enter your password" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+        <p id="login-feedback" hidden class="font-body text-body-md text-on-success-container bg-success-container px-gutter-md py-gutter-sm rounded"></p>
+        <button type="submit" class="w-full py-gutter-sm px-gutter-lg rounded bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-lg">
+          Sign In to Portal
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var searchData = [
+        { title: 'Electrician — Maintenance Services', category: 'Service Providers', href: '#service-providers' },
+        { title: 'Plumber — Maintenance Services', category: 'Service Providers', href: '#service-providers' },
+        { title: 'Housekeeping & Cleaning', category: 'Service Providers', href: '#service-providers' },
+        { title: 'Association Members Directory', category: 'Association', href: '#association-members' },
+        { title: 'Clubhouse & Swimming Pool', category: 'Amenities', href: '#amenities' },
+        { title: 'Apartment Rules & Regulations (PDF)', category: 'Rules', href: '#rules-regulations' },
+        { title: 'Emergency Contacts & Security Gate', category: 'Emergency', href: '#emergency-contacts' },
+        { title: 'Important Documents & Minutes', category: 'Documents', href: '#important-documents' },
+        { title: 'Society Ward 6 & Directions', category: 'Location', href: '#location-directions' }
+      ];
+
+      var searchInput = document.getElementById('global-search-input');
+      var searchForm = document.getElementById('global-search-form');
+      var dropdown = document.getElementById('search-results-dropdown');
+
+      function renderResults(query) {
+        if (!dropdown) return;
+        var q = (query || '').trim().toLowerCase();
+        if (!q) {
+          dropdown.hidden = true;
+          dropdown.innerHTML = '';
+          return;
+        }
+        var matches = searchData.filter(function (item) {
+          return item.title.toLowerCase().indexOf(q) !== -1 || item.category.toLowerCase().indexOf(q) !== -1;
+        });
+        if (matches.length === 0) {
+          dropdown.innerHTML = '<p class="px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface-variant">No matching community records found.</p>';
+        } else {
+          dropdown.innerHTML = matches.map(function (item) {
+            return '<a href="' + item.href + '" class="block px-gutter-md py-gutter-sm hover:bg-light-surface-container-low border-b last:border-b-0 border-light-outline-variant">' +
+              '<span class="block font-title text-title-md text-light-primary">' + item.title + '</span>' +
+              '<span class="block font-label text-label-sm text-light-on-surface-variant">' + item.category + '</span>' +
+              '</a>';
+          }).join('');
+        }
+        dropdown.hidden = false;
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener('input', function (e) {
+          renderResults(e.target.value);
+        });
+      }
+      if (searchForm) {
+        searchForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          renderResults(searchInput ? searchInput.value : '');
+        });
+      }
+      document.addEventListener('click', function (e) {
+        if (dropdown && searchForm && !searchForm.contains(e.target) && !dropdown.contains(e.target)) {
+          dropdown.hidden = true;
+        }
+      });
+
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileNav = document.getElementById('mobile-nav');
+      if (mobileBtn && mobileNav) {
+        mobileBtn.addEventListener('click', function () {
+          var isHidden = mobileNav.hidden;
+          mobileNav.hidden = !isHidden;
+          mobileBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+      }
+
+      var openLoginBtn = document.getElementById('open-login-btn');
+      var closeLoginBtn = document.getElementById('close-login-btn');
+      var loginModal = document.getElementById('login-modal');
+      var loginForm = document.getElementById('login-form');
+      var loginFeedback = document.getElementById('login-feedback');
+
+      if (openLoginBtn && loginModal) {
+        openLoginBtn.addEventListener('click', function () {
+          loginModal.hidden = false;
+        });
+      }
+      if (closeLoginBtn && loginModal) {
+        closeLoginBtn.addEventListener('click', function () {
+          loginModal.hidden = true;
+        });
+      }
+      if (loginForm && loginFeedback) {
+        loginForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          loginFeedback.textContent = 'Supabase authentication is ready to connect via environment keys.';
+          loginFeedback.hidden = false;
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
